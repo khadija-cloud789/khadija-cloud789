@@ -67,12 +67,6 @@ DevOps Engineer with hands-on experience building automated CI/CD pipelines, con
 
 ---
 
-## 📊 GitHub Stats
-
-![Khadija's GitHub Stats](https://github-readme-stats.vercel.app/api?username=khadija-cloud789&show_icons=true&theme=tokyonight)
-
----
-
 ## 📫 Connect
 
 - LinkedIn: [khadija-ghous-a440103b6](https://www.linkedin.com/in/khadija-ghous-a440103b6)
